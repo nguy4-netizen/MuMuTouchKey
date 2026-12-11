@@ -1,3 +1,5 @@
+name: Build MuMuTouchKeyStudio APK
+
 on:
   push:
     branches: [ main, master ]
